@@ -1,110 +1,141 @@
-<!-- GitHub Profile README for panchalsujal1938-tester -->
-
 <div align="center">
 
-# 👋 Hi, I'm Sujal Panchal
+# Hi, I'm Sujal Panchal 👋
 
-### QA-Focused BCA Student • Manual Testing • SQL • API Testing • Building Real-World Web Products
+### Aspiring QA Engineer | BCA Final Year
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&text=Sujal%20Panchal&fontAlign=50&fontAlignY=38&color=0:07110A,50:12351E,100:00C853&fontColor=F5FFF7&desc=QA%20%7C%20Testing%20%7C%20Web%20Projects&descAlign=50&descAlignY=62" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=900&color=10B981&center=true&vCenter=true&width=760&lines=Manual+Testing+%7C+SQL+%7C+API+Testing;Test+%E2%86%92+Find+%E2%86%92+Report+%E2%86%92+Improve;Building+and+testing+real-world+web+applications" alt="Animated typing intro" />
 
-</div>
-
-## ⚡ About Me
-
-```text
-🎓 BCA Student
-🧪 Focused on Manual QA & Software Testing
-🔍 Interested in finding defects before users do
-🗄️ Working with SQL, Supabase & real-world data flows
-🌐 Building practical web products, not just college demos
-🚀 Currently improving my testing, API and project skills
-```
-
-## 🧪 QA & Testing Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Manual%20Testing-00C853?style=for-the-badge&logo=checkmarx&logoColor=white" />
-  <img src="https://img.shields.io/badge/SDLC%20%2F%20STLC-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Test%20Cases-0F172A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Bug%20Reporting-16A34A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/API%20Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+<p>
+  <a href="https://github.com/panchalsujal1938-tester?tab=repositories"><img src="https://img.shields.io/badge/View_Repositories-0F766E?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://suvarnsetu.netlify.app/"><img src="https://img.shields.io/badge/Live_Project-SuvarnSetu-10B981?style=for-the-badge&logo=netlify&logoColor=white"></a>
 </p>
-
-## 💻 Tech I Work With
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,git,github,supabase,vscode" />
-</p>
-
-## 🚀 Featured Project
-
-### 🟢 SuvarnSetu
-**Digital Interest & Loan Management System for jewellery businesses**
-
-A secure cloud-based web application for managing customers, loans, interest calculations, receipts, backups and account data across devices.
-
-**Highlights**
-- Secure email authentication + OTP
-- Supabase cloud database
-- Row Level Security (RLS)
-- Automatic cloud backups
-- Multi-device sync
-- Loan & interest calculations
-- Customer and receipt management
-- English / Hindi / Gujarati support
-- Account deletion flow with password verification
-- Live deployment on Netlify
-- Google Search Console indexing configured
-
-🌐 **Live Demo:** https://suvarnsetu.netlify.app/
-
-> Full repository, screenshots and versioned release coming next.
-
-## 📌 What I'm Building Next
-
-- 🍽️ **DineFlow** — QR-based restaurant ordering & management system
-- 🥗 **TiffinConnect** — Customer + vendor tiffin ordering platform
-- 🧪 More QA-focused testing projects and case studies
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=panchalsujal1938-tester&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00C853&icon_color=00C853&text_color=C9D1D9" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=panchalsujal1938-tester&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00C853&text_color=C9D1D9" />
-
-</div>
-
-## 🎯 Current Focus
-
-```text
-✔ Manual Testing fundamentals
-✔ Writing better test cases
-✔ Defect reporting
-✔ API testing with Postman
-✔ SQL validation
-✔ Real-world project testing
-✔ Building a strong QA portfolio
-```
-
-## 🤝 Let's Connect
-
-I'm open to **QA Intern**, **Software Testing Intern**, and **Manual Testing** opportunities.
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=panchalsujal1938-tester&label=PROFILE%20VIEWS&color=00c853&style=for-the-badge" />
 
 </div>
 
 ---
 
+## 👨‍💻 About Me
+
+- 🎓 BCA Final Year student at **ITM Vocational University, Vadodara**
+- 🧪 Focused on **Manual Testing, Software QA, API Testing and SQL**
+- 🔍 I enjoy finding issues, writing clear test cases and improving product quality
+- 🌐 Building practical web projects and testing real user flows
+- 🚀 Open to **QA Intern / Software Testing Intern / Manual Testing** opportunities
+
+---
+
+## 🧪 Skills & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Manual_Testing-E8FFF7?style=for-the-badge&logo=checkmarx&logoColor=059669&labelColor=F8FFFC&color=D1FAE5">
+  <img src="https://img.shields.io/badge/SQL-EEF7FF?style=for-the-badge&logo=postgresql&logoColor=2563EB&labelColor=F8FBFF&color=DBEAFE">
+  <img src="https://img.shields.io/badge/API_Testing-FFF4EC?style=for-the-badge&logo=postman&logoColor=F97316&labelColor=FFFBF7&color=FFEDD5">
+  <img src="https://img.shields.io/badge/Jira-F1F5FF?style=for-the-badge&logo=jira&logoColor=2563EB&labelColor=F8FAFF&color=DBEAFE">
+  <img src="https://img.shields.io/badge/Postman-FFF4EC?style=for-the-badge&logo=postman&logoColor=FF6C37&labelColor=FFF9F5&color=FFEDD5">
+  <img src="https://img.shields.io/badge/Git_&_GitHub-F4F4F5?style=for-the-badge&logo=github&logoColor=18181B&labelColor=FAFAFA&color=E4E4E7">
+  <img src="https://img.shields.io/badge/Supabase-EAFFF5?style=for-the-badge&logo=supabase&logoColor=10B981&labelColor=F8FFFC&color=D1FAE5">
+</p>
+
+### Testing knowledge
+SDLC · STLC · Functional Testing · Non-Functional Testing · Smoke · Sanity · Regression · Retesting · Defect Life Cycle · Severity vs Priority · Test Cases
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🟢 SuvarnSetu
+**Jewellery Interest & Loan Management System**
+
+A web-based system for jewellery businesses to manage pledge loans, monthly interest, customers, receipts, cloud backups and multi-device data.
+
+**Highlights:**  
+✓ Interest calculator  
+✓ Loan & customer management  
+✓ English / Hindi / Gujarati  
+✓ OTP authentication  
+✓ Supabase cloud sync  
+✓ Automatic backups  
+
+**Stack:** HTML · CSS · JavaScript · Supabase · Netlify
+
+[🌐 Live Website](https://suvarnsetu.netlify.app/)
+
+</td>
+<td width="33%" valign="top">
+
+### 🍽️ DineFlow
+**QR Restaurant Ordering System**
+
+QR-based restaurant ordering and management platform with customer ordering and role-based restaurant staff flows.
+
+**Status:** In development
+
+**Focus:**  
+✓ QR ordering  
+✓ Order tracking  
+✓ Staff roles  
+✓ Restaurant workflow
+
+</td>
+<td width="33%" valign="top">
+
+### 🥗 TiffinConnect
+**Tiffin Ordering Platform**
+
+Customer and vendor platform for browsing menus, ordering meals, cart/checkout and vendor-side order management.
+
+**Stack:** HTML · CSS · JavaScript
+
+**Status:** Project showcase
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Activity
+
 <div align="center">
 
-### `Test • Learn • Build • Improve`
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=panchalsujal1938-tester&show_icons=true&hide_border=true&bg_color=F8FFFC&title_color=047857&text_color=334155&icon_color=10B981" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=panchalsujal1938-tester&layout=compact&hide_border=true&bg_color=F8FFFC&title_color=047857&text_color=334155" />
+
+</div>
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=panchalsujal1938-tester&bg_color=ffffff&color=334155&line=10b981&point=0f766e&area=true&hide_border=true" width="96%" />
+</div>
+
+---
+
+## 🎯 Current Focus
+
+- Improving manual testing fundamentals
+- Practising API testing with Postman
+- Strengthening SQL validation
+- Testing real-world projects
+- Preparing for QA internship and junior QA opportunities
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-panchalsujal1938--tester-181717?style=for-the-badge&logo=github)](https://github.com/panchalsujal1938-tester)
+[![Live Project](https://img.shields.io/badge/SuvarnSetu-Live_Website-10B981?style=for-the-badge&logo=netlify&logoColor=white)](https://suvarnsetu.netlify.app/)
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=panchalsujal1938-tester&label=Profile+Views&color=10b981&style=flat-square" />
+
+### Test • Learn • Improve • Repeat
 
 </div>
