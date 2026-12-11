@@ -1,93 +1,92 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="860" viewBox="0 0 1500 860">
 <defs>
-  <linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#fffdf9"/><stop offset="1" stop-color="#f3fffb"/></linearGradient>
-  <linearGradient id="mint" x1="0" x2="1"><stop offset="0" stop-color="#d9fff0"/><stop offset="1" stop-color="#dff8ff"/></linearGradient>
-  <linearGradient id="hero" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8fff7"/></linearGradient>
-  <filter id="shadow"><feDropShadow dx="0" dy="5" stdDeviation="10" flood-color="#0f172a" flood-opacity=".12"/></filter>
-  <clipPath id="avatar"><circle cx="155" cy="170" r="94"/></clipPath>
+  <linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#071018"/><stop offset=".55" stop-color="#0a1320"/><stop offset="1" stop-color="#091018"/></linearGradient>
+  <linearGradient id="hero" x1="0" x2="1"><stop offset="0" stop-color="#0b1822"/><stop offset=".55" stop-color="#0d1722"/><stop offset="1" stop-color="#211426"/></linearGradient>
+  <linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#30e0b3"/><stop offset=".55" stop-color="#68d5ff"/><stop offset="1" stop-color="#f58ab7"/></linearGradient>
+  <linearGradient id="cardg" x1="0" x2="1"><stop offset="0" stop-color="#0c1c20"/><stop offset="1" stop-color="#151720"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <style>
-    .t{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#10211b}
-    .muted{fill:#4b635b}.h1{font-size:54px;font-weight:800}.h2{font-size:26px;font-weight:800}
-    .h3{font-size:22px;font-weight:800}.body{font-size:18px}.small{font-size:15px}.pill{font-size:16px;font-weight:700}
+    .t{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#edf5f3}
+    .muted{fill:#a8b6b4}.h1{font-size:50px;font-weight:800}.h2{font-size:26px;font-weight:800}
+    .h3{font-size:21px;font-weight:800}.body{font-size:17px}.small{font-size:14px}.pill{font-size:15px;font-weight:700}
   </style>
 </defs>
-<rect width="1500" height="860" rx="28" fill="url(#bg)"/>
 
-<rect x="28" y="28" width="300" height="804" rx="28" fill="#ffffff" filter="url(#shadow)"/>
-<circle cx="155" cy="170" r="104" fill="#b9f8df"/>
-<image href="https://raw.githubusercontent.com/panchalsujal1938-tester/panchalsujal1938-tester/main/assets/profile-photo.jpg" x="61" y="76" width="188" height="188" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar)"/>
-<circle cx="155" cy="170" r="96" fill="none" stroke="#ffffff" stroke-width="8"/>
-<text class="t h2" x="58" y="320">Sujal Panchal</text>
-<text class="t body" x="58" y="352" fill="#0f766e">Aspiring QA Engineer</text>
-<line x1="58" y1="382" x2="58" y2="462" stroke="#27c99a" stroke-width="4" stroke-linecap="round"/>
-<text class="t body" x="76" y="402">BCA student &amp; Software Testing</text>
-<text class="t body" x="76" y="428">learner focused on reliable,</text>
-<text class="t body" x="76" y="454">user-friendly software.</text>
-<text class="t small" x="58" y="515">BCA Final Year</text>
-<text class="t small" x="58" y="548">Vadodara, Gujarat</text>
-<text class="t small" x="58" y="581">Manual Testing / QA</text>
-<text class="t small" x="58" y="614">Open to Internships &amp; Full-Time</text>
-<rect x="58" y="660" width="210" height="48" rx="14" fill="#0f766e"/>
-<text x="163" y="691" text-anchor="middle" class="pill" fill="#ffffff">GitHub Profile</text>
-<text class="t h3" x="58" y="758">Connect</text>
-<text class="t small muted" x="58" y="790">LinkedIn • Email • Portfolio</text>
+<rect width="1500" height="860" rx="30" fill="url(#bg)"/>
+<rect x="24" y="24" width="300" height="812" rx="26" fill="#09131d" stroke="#263743"/>
+<circle cx="174" cy="165" r="102" fill="#0d1b23" stroke="#39e0b5" stroke-width="4" filter="url(#glow)"/>
+<text x="174" y="185" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="70" font-weight="800" fill="url(#accent)">SP</text>
+<text class="t h2" x="54" y="315">Sujal Panchal</text>
+<text class="t body" x="54" y="348" fill="#c9d5d2">Aspiring QA Engineer</text>
+<text class="t body muted" x="54" y="394">BCA Final Year student, focused on</text>
+<text class="t body muted" x="54" y="421">software testing, quality assurance</text>
+<text class="t body muted" x="54" y="448">and real-world applications.</text>
+<text class="t small" x="54" y="508">📍 Vadodara, Gujarat</text>
+<text class="t small" x="54" y="541">🎓 BCA Student (Final Year)</text>
+<text class="t small" x="54" y="574">💼 Open to QA Internships</text>
+<circle cx="62" cy="614" r="8" fill="#23d97e"/><text class="t small" x="82" y="619">Available for opportunities</text>
+<line x1="54" y1="650" x2="290" y2="650" stroke="#33424e"/>
+<text class="t h3" x="54" y="694">Connect</text>
+<rect x="54" y="718" width="236" height="42" rx="12" fill="#0d1923" stroke="#455563"/>
+<text class="t pill" x="172" y="745" text-anchor="middle">LinkedIn ↗</text>
+<rect x="54" y="772" width="236" height="42" rx="12" fill="#0d1923" stroke="#455563"/>
+<text class="t pill" x="172" y="799" text-anchor="middle">Portfolio ↗</text>
 
-<rect x="356" y="28" width="1116" height="300" rx="28" fill="url(#hero)" filter="url(#shadow)"/>
-<rect x="392" y="60" width="118" height="38" rx="18" fill="#d9fff0"/>
-<text class="t pill" x="451" y="85" text-anchor="middle">Hi there!</text>
-<text class="t h1" x="392" y="150">I’m <tspan fill="#0f9d83">Sujal Panchal</tspan></text>
-<text class="t h2" x="392" y="193">Aspiring QA Engineer</text>
-<line x1="393" y1="220" x2="393" y2="280" stroke="#27c99a" stroke-width="4"/>
-<text class="t body" x="416" y="240">BCA student exploring Quality Assurance,</text>
-<text class="t body" x="416" y="268">Test Design, API Testing and real-world projects.</text>
+<rect x="350" y="24" width="1126" height="812" rx="26" fill="#08121b" stroke="#2a3a46"/>
+<rect x="380" y="54" width="1066" height="220" rx="22" fill="url(#hero)"/>
+<path d="M1140 54 C1260 110 1320 120 1446 54 L1446 274 C1320 240 1245 228 1140 260Z" fill="#7a345e" opacity=".35"/>
+<path d="M1050 274 C1160 165 1250 110 1446 75" fill="none" stroke="#2ce7b1" stroke-width="3" opacity=".7"/>
+<text class="t h1" x="420" y="125">Hi, I’m <tspan fill="url(#accent)">Sujal Panchal</tspan></text>
+<rect x="421" y="150" width="6" height="40" rx="3" fill="#2de7b1"/>
+<text class="t h2" x="442" y="181">Aspiring QA Engineer  |  BCA Final Year</text>
+<text class="t body" x="420" y="218">Passionate about software testing and quality assurance. I enjoy testing real-world applications,</text>
+<text class="t body" x="420" y="244">finding issues, improving quality, and ensuring a smooth user experience.</text>
+<rect x="1200" y="92" width="160" height="110" rx="14" fill="#0e2c2c" stroke="#4ef1c5" stroke-width="3"/>
+<rect x="1223" y="113" width="114" height="13" rx="6" fill="#3ed2ab" opacity=".8"/>
+<rect x="1223" y="138" width="90" height="10" rx="5" fill="#3ed2ab" opacity=".55"/>
+<rect x="1223" y="158" width="75" height="10" rx="5" fill="#3ed2ab" opacity=".4"/>
+<circle cx="1345" cy="190" r="38" fill="#0e7b65" stroke="#5dffd2" stroke-width="4"/>
+<path d="M1328 190 l13 13 27-31" fill="none" stroke="#eafff7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 
-<rect x="1008" y="78" width="270" height="158" rx="14" fill="#0d443e" transform="rotate(2 1143 157)"/>
-<rect x="1032" y="102" width="222" height="112" rx="9" fill="#0a5f55"/>
-<circle cx="1210" cy="160" r="34" fill="#14b88e"/>
-<path d="M1195 160 l12 12 23-28" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="985" y="235" width="330" height="18" rx="9" fill="#cad8d4"/>
-<rect x="1308" y="84" width="120" height="46" rx="14" fill="#fff" opacity=".95"/><text class="t pill" x="1368" y="113" text-anchor="middle">Test</text>
-<rect x="1328" y="146" width="120" height="46" rx="14" fill="#fff" opacity=".95"/><text class="t pill" x="1388" y="175" text-anchor="middle">Validate</text>
-<rect x="1295" y="208" width="120" height="46" rx="14" fill="#fff" opacity=".95"/><text class="t pill" x="1355" y="237" text-anchor="middle">Report</text>
+<text class="t h2" x="390" y="326">About</text><line x1="468" y1="318" x2="730" y2="318" stroke="#42525e"/>
+<rect x="390" y="345" width="385" height="110" rx="18" fill="#0d1923" stroke="#475766"/>
+<circle cx="438" cy="399" r="24" fill="#0d6d5d"/><text x="438" y="407" text-anchor="middle" font-size="28">◎</text>
+<text class="t body" x="480" y="377">Detail-oriented QA learner practising</text>
+<text class="t body" x="480" y="403">manual and API testing while building</text>
+<text class="t body" x="480" y="429">strong real-world project experience.</text>
 
-<rect x="356" y="350" width="540" height="190" rx="24" fill="#ffffff" filter="url(#shadow)"/>
-<text class="t h2" x="390" y="395">Skills &amp; Tools</text>
-<rect x="390" y="420" width="135" height="38" rx="19" fill="#dcfce7"/><text class="t pill" x="457" y="445" text-anchor="middle">Manual Testing</text>
-<rect x="545" y="420" width="135" height="38" rx="19" fill="#dbeafe"/><text class="t pill" x="612" y="445" text-anchor="middle">SQL</text>
-<rect x="700" y="420" width="135" height="38" rx="19" fill="#d9fff0"/><text class="t pill" x="767" y="445" text-anchor="middle">API Testing</text>
-<rect x="390" y="478" width="135" height="38" rx="19" fill="#e0e7ff"/><text class="t pill" x="457" y="503" text-anchor="middle">Jira</text>
-<rect x="545" y="478" width="135" height="38" rx="19" fill="#ffedd5"/><text class="t pill" x="612" y="503" text-anchor="middle">Postman</text>
-<rect x="700" y="478" width="135" height="38" rx="19" fill="#ede9fe"/><text class="t pill" x="767" y="503" text-anchor="middle">Automation Basics</text>
+<text class="t h2" x="820" y="326">Skills / Tools</text><line x1="955" y1="318" x2="1415" y2="318" stroke="#42525e"/>
+<rect x="820" y="347" width="150" height="40" rx="12" fill="#101c25" stroke="#41535e"/><text class="t pill" x="895" y="373" text-anchor="middle">Manual Testing</text><rect x="985" y="347" width="95" height="40" rx="12" fill="#101c25" stroke="#41535e"/><text class="t pill" x="1032.5" y="373" text-anchor="middle">SQL</text><rect x="1095" y="347" width="125" height="40" rx="12" fill="#101c25" stroke="#41535e"/><text class="t pill" x="1157.5" y="373" text-anchor="middle">API Testing</text><rect x="1235" y="347" width="90" height="40" rx="12" fill="#101c25" stroke="#41535e"/><text class="t pill" x="1280" y="373" text-anchor="middle">Jira</text><rect x="1340" y="347" width="95" height="40" rx="12" fill="#101c25" stroke="#41535e"/><text class="t pill" x="1387.5" y="373" text-anchor="middle">Postman</text><rect x="820" y="402" width="140" height="40" rx="12" fill="#101c25" stroke="#41535e"/><text class="t pill" x="890" y="428" text-anchor="middle">Git & GitHub</text><rect x="975" y="402" width="175" height="40" rx="12" fill="#101c25" stroke="#41535e"/><text class="t pill" x="1062.5" y="428" text-anchor="middle">Automation Basics</text>
 
-<rect x="920" y="350" width="552" height="190" rx="24" fill="#ffffff" filter="url(#shadow)"/>
-<text class="t h2" x="956" y="395">GitHub Stats</text>
-<text class="t h2" x="1000" y="460" text-anchor="middle">1+</text><text class="t small muted" x="1000" y="487" text-anchor="middle">Repositories</text>
-<text class="t h2" x="1120" y="460" text-anchor="middle">QA</text><text class="t small muted" x="1120" y="487" text-anchor="middle">Primary Focus</text>
-<text class="t h2" x="1240" y="460" text-anchor="middle">3</text><text class="t small muted" x="1240" y="487" text-anchor="middle">Projects</text>
-<text class="t h2" x="1360" y="460" text-anchor="middle">∞</text><text class="t small muted" x="1360" y="487" text-anchor="middle">Learning</text>
+<text class="t h2" x="390" y="505">Featured Projects</text><line x1="590" y1="497" x2="1415" y2="497" stroke="#42525e"/>
 
-<rect x="356" y="565" width="1116" height="212" rx="24" fill="#ffffff" filter="url(#shadow)"/>
-<text class="t h2" x="390" y="608">Featured Projects</text>
-<rect x="390" y="632" width="330" height="118" rx="18" fill="url(#mint)" stroke="#a7f3d0"/>
-<rect x="410" y="650" width="56" height="56" rx="14" fill="#0f766e"/>
-<text x="438" y="689" text-anchor="middle" font-size="40" font-family="Georgia" font-weight="700" fill="#f4c85b">S</text>
-<text class="t h3" x="484" y="674">SuvarnSetu</text>
-<text class="t small" x="484" y="700">Jewellery Interest &amp; Loan</text>
-<text class="t small" x="484" y="722">Management System</text>
+<rect x="390" y="530" width="325" height="120" rx="18" fill="url(#cardg)" stroke="#35e1b4"/>
+<circle cx="440" cy="590" r="32" fill="#15372e" stroke="#e3b94f" stroke-width="2"/><text x="440" y="601" text-anchor="middle" font-family="Georgia" font-size="36" font-weight="700" fill="#e3b94f">S</text>
+<text class="t h3" x="490" y="565">SuvarnSetu ↗</text>
+<text class="t small" x="490" y="592">Jewellery Interest &amp; Loan</text><text class="t small" x="490" y="614">Management System</text>
+<rect x="490" y="625" width="78" height="24" rx="12" fill="#0b5c4d"/><text class="t small" x="529" y="642" text-anchor="middle">Web App</text>
 
-<rect x="744" y="632" width="330" height="118" rx="18" fill="#f8fffd" stroke="#d7eee6"/>
-<rect x="764" y="650" width="56" height="56" rx="14" fill="#22b8a0"/>
-<text x="792" y="686" text-anchor="middle" font-size="28">T</text>
-<text class="t h3" x="838" y="674">TiffinConnect</text>
-<text class="t small" x="838" y="700">Customer + vendor tiffin</text><text class="t small" x="838" y="722">ordering platform</text>
+<rect x="735" y="530" width="325" height="120" rx="18" fill="url(#cardg)" stroke="#58d893"/>
+<circle cx="785" cy="590" r="32" fill="#17462f"/><text x="785" y="600" text-anchor="middle" font-size="32">▣</text>
+<text class="t h3" x="835" y="565">TiffinConnect ↗</text>
+<text class="t small" x="835" y="592">Customer &amp; vendor tiffin</text><text class="t small" x="835" y="614">ordering platform</text>
+<rect x="835" y="625" width="78" height="24" rx="12" fill="#0b5c4d"/><text class="t small" x="874" y="642" text-anchor="middle">Web App</text>
 
-<rect x="1098" y="632" width="330" height="118" rx="18" fill="#f8fffd" stroke="#d7eee6"/>
-<rect x="1118" y="650" width="56" height="56" rx="14" fill="#3994a4"/>
-<text x="1146" y="686" text-anchor="middle" font-size="28">D</text>
-<text class="t h3" x="1192" y="674">DineFlow</text>
-<text class="t small" x="1192" y="700">QR restaurant ordering &amp;</text><text class="t small" x="1192" y="722">management system</text>
+<rect x="1080" y="530" width="325" height="120" rx="18" fill="#1a1518" stroke="#ef826d"/>
+<circle cx="1130" cy="590" r="32" fill="#9b3e36"/><text x="1130" y="600" text-anchor="middle" font-size="30">🍴</text>
+<text class="t h3" x="1180" y="565">DineFlow ↗</text>
+<text class="t small" x="1180" y="592">QR restaurant ordering &amp;</text><text class="t small" x="1180" y="614">management system</text>
+<rect x="1180" y="625" width="78" height="24" rx="12" fill="#0b5c4d"/><text class="t small" x="1219" y="642" text-anchor="middle">Web App</text>
 
-<rect x="356" y="795" width="1116" height="42" rx="18" fill="#d9fff0"/>
-<text class="t h3" x="390" y="824">Let’s Connect!</text>
-<text class="t small" x="600" y="823">Open to QA internships, collaborations and learning opportunities.</text>
+<text class="t h2" x="390" y="705">GitHub Stats</text><line x1="535" y1="697" x2="850" y2="697" stroke="#42525e"/>
+<rect x="390" y="720" width="460" height="78" rx="16" fill="#0d1923" stroke="#42525e"/>
+<text class="t h3" x="455" y="754" text-anchor="middle">1+</text><text class="t small muted" x="455" y="779" text-anchor="middle">Repos</text>
+<text class="t h3" x="575" y="754" text-anchor="middle">3</text><text class="t small muted" x="575" y="779" text-anchor="middle">Projects</text>
+<text class="t h3" x="695" y="754" text-anchor="middle">QA</text><text class="t small muted" x="695" y="779" text-anchor="middle">Focus</text>
+<text class="t h3" x="805" y="754" text-anchor="middle">∞</text><text class="t small muted" x="805" y="779" text-anchor="middle">Learning</text>
+
+<text class="t h2" x="900" y="705">Coding Activity</text><line x1="1070" y1="697" x2="1415" y2="697" stroke="#42525e"/>
+<rect x="900" y="720" width="505" height="78" rx="16" fill="#0d1923" stroke="#42525e"/>
+<rect x="922" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.22"/><rect x="942" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.5"/><rect x="962" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.9"/><rect x="982" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.35"/><rect x="1002" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.72"/><rect x="1022" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.22"/><rect x="1042" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.5"/><rect x="1062" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.9"/><rect x="1082" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.35"/><rect x="1102" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.72"/><rect x="1122" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.22"/><rect x="1142" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.5"/><rect x="1162" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.9"/><rect x="1182" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.35"/><rect x="1202" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.72"/><rect x="1222" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.22"/><rect x="1242" y="740" width="13" height="13" rx="2" fill="#28d987" opacity="0.5"/><rect x="922" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.9"/><rect x="942" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.35"/><rect x="962" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.72"/><rect x="982" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.22"/><rect x="1002" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.5"/><rect x="1022" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.9"/><rect x="1042" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.35"/><rect x="1062" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.72"/><rect x="1082" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.22"/><rect x="1102" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.5"/><rect x="1122" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.9"/><rect x="1142" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.35"/><rect x="1162" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.72"/><rect x="1182" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.22"/><rect x="1202" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.5"/><rect x="1222" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.9"/><rect x="1242" y="765" width="13" height="13" rx="2" fill="#28d987" opacity="0.35"/>
+<text class="t small" x="1280" y="751">Keep testing, building</text><text class="t small" x="1280" y="774">and improving! 🚀</text>
 </svg>
