@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="860" viewBox="0 0 1500 860">
+<defs>
+  <linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#fffdf9"/><stop offset="1" stop-color="#f3fffb"/></linearGradient>
+  <linearGradient id="mint" x1="0" x2="1"><stop offset="0" stop-color="#d9fff0"/><stop offset="1" stop-color="#dff8ff"/></linearGradient>
+  <linearGradient id="hero" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8fff7"/></linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="5" stdDeviation="10" flood-color="#0f172a" flood-opacity=".12"/></filter>
+  <clipPath id="avatar"><circle cx="155" cy="170" r="94"/></clipPath>
+  <style>
+    .t{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#10211b}
+    .muted{fill:#4b635b}.h1{font-size:54px;font-weight:800}.h2{font-size:26px;font-weight:800}
+    .h3{font-size:22px;font-weight:800}.body{font-size:18px}.small{font-size:15px}.pill{font-size:16px;font-weight:700}
+  </style>
+</defs>
+<rect width="1500" height="860" rx="28" fill="url(#bg)"/>
+
+<rect x="28" y="28" width="300" height="804" rx="28" fill="#ffffff" filter="url(#shadow)"/>
+<circle cx="155" cy="170" r="104" fill="#b9f8df"/>
+<image href="https://raw.githubusercontent.com/panchalsujal1938-tester/panchalsujal1938-tester/main/assets/profile-photo.jpg" x="61" y="76" width="188" height="188" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar)"/>
+<circle cx="155" cy="170" r="96" fill="none" stroke="#ffffff" stroke-width="8"/>
+<text class="t h2" x="58" y="320">Sujal Panchal</text>
+<text class="t body" x="58" y="352" fill="#0f766e">Aspiring QA Engineer</text>
+<line x1="58" y1="382" x2="58" y2="462" stroke="#27c99a" stroke-width="4" stroke-linecap="round"/>
+<text class="t body" x="76" y="402">BCA student &amp; Software Testing</text>
+<text class="t body" x="76" y="428">learner focused on reliable,</text>
+<text class="t body" x="76" y="454">user-friendly software.</text>
+<text class="t small" x="58" y="515">BCA Final Year</text>
+<text class="t small" x="58" y="548">Vadodara, Gujarat</text>
+<text class="t small" x="58" y="581">Manual Testing / QA</text>
+<text class="t small" x="58" y="614">Open to Internships &amp; Full-Time</text>
+<rect x="58" y="660" width="210" height="48" rx="14" fill="#0f766e"/>
+<text x="163" y="691" text-anchor="middle" class="pill" fill="#ffffff">GitHub Profile</text>
+<text class="t h3" x="58" y="758">Connect</text>
+<text class="t small muted" x="58" y="790">LinkedIn • Email • Portfolio</text>
+
+<rect x="356" y="28" width="1116" height="300" rx="28" fill="url(#hero)" filter="url(#shadow)"/>
+<rect x="392" y="60" width="118" height="38" rx="18" fill="#d9fff0"/>
+<text class="t pill" x="451" y="85" text-anchor="middle">Hi there!</text>
+<text class="t h1" x="392" y="150">I’m <tspan fill="#0f9d83">Sujal Panchal</tspan></text>
+<text class="t h2" x="392" y="193">Aspiring QA Engineer</text>
+<line x1="393" y1="220" x2="393" y2="280" stroke="#27c99a" stroke-width="4"/>
+<text class="t body" x="416" y="240">BCA student exploring Quality Assurance,</text>
+<text class="t body" x="416" y="268">Test Design, API Testing and real-world projects.</text>
+
+<rect x="1008" y="78" width="270" height="158" rx="14" fill="#0d443e" transform="rotate(2 1143 157)"/>
+<rect x="1032" y="102" width="222" height="112" rx="9" fill="#0a5f55"/>
+<circle cx="1210" cy="160" r="34" fill="#14b88e"/>
+<path d="M1195 160 l12 12 23-28" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="985" y="235" width="330" height="18" rx="9" fill="#cad8d4"/>
+<rect x="1308" y="84" width="120" height="46" rx="14" fill="#fff" opacity=".95"/><text class="t pill" x="1368" y="113" text-anchor="middle">Test</text>
+<rect x="1328" y="146" width="120" height="46" rx="14" fill="#fff" opacity=".95"/><text class="t pill" x="1388" y="175" text-anchor="middle">Validate</text>
+<rect x="1295" y="208" width="120" height="46" rx="14" fill="#fff" opacity=".95"/><text class="t pill" x="1355" y="237" text-anchor="middle">Report</text>
+
+<rect x="356" y="350" width="540" height="190" rx="24" fill="#ffffff" filter="url(#shadow)"/>
+<text class="t h2" x="390" y="395">Skills &amp; Tools</text>
+<rect x="390" y="420" width="135" height="38" rx="19" fill="#dcfce7"/><text class="t pill" x="457" y="445" text-anchor="middle">Manual Testing</text>
+<rect x="545" y="420" width="135" height="38" rx="19" fill="#dbeafe"/><text class="t pill" x="612" y="445" text-anchor="middle">SQL</text>
+<rect x="700" y="420" width="135" height="38" rx="19" fill="#d9fff0"/><text class="t pill" x="767" y="445" text-anchor="middle">API Testing</text>
+<rect x="390" y="478" width="135" height="38" rx="19" fill="#e0e7ff"/><text class="t pill" x="457" y="503" text-anchor="middle">Jira</text>
+<rect x="545" y="478" width="135" height="38" rx="19" fill="#ffedd5"/><text class="t pill" x="612" y="503" text-anchor="middle">Postman</text>
+<rect x="700" y="478" width="135" height="38" rx="19" fill="#ede9fe"/><text class="t pill" x="767" y="503" text-anchor="middle">Automation Basics</text>
+
+<rect x="920" y="350" width="552" height="190" rx="24" fill="#ffffff" filter="url(#shadow)"/>
+<text class="t h2" x="956" y="395">GitHub Stats</text>
+<text class="t h2" x="1000" y="460" text-anchor="middle">1+</text><text class="t small muted" x="1000" y="487" text-anchor="middle">Repositories</text>
+<text class="t h2" x="1120" y="460" text-anchor="middle">QA</text><text class="t small muted" x="1120" y="487" text-anchor="middle">Primary Focus</text>
+<text class="t h2" x="1240" y="460" text-anchor="middle">3</text><text class="t small muted" x="1240" y="487" text-anchor="middle">Projects</text>
+<text class="t h2" x="1360" y="460" text-anchor="middle">∞</text><text class="t small muted" x="1360" y="487" text-anchor="middle">Learning</text>
+
+<rect x="356" y="565" width="1116" height="212" rx="24" fill="#ffffff" filter="url(#shadow)"/>
+<text class="t h2" x="390" y="608">Featured Projects</text>
+<rect x="390" y="632" width="330" height="118" rx="18" fill="url(#mint)" stroke="#a7f3d0"/>
+<rect x="410" y="650" width="56" height="56" rx="14" fill="#0f766e"/>
+<text x="438" y="689" text-anchor="middle" font-size="40" font-family="Georgia" font-weight="700" fill="#f4c85b">S</text>
+<text class="t h3" x="484" y="674">SuvarnSetu</text>
+<text class="t small" x="484" y="700">Jewellery Interest &amp; Loan</text>
+<text class="t small" x="484" y="722">Management System</text>
+
+<rect x="744" y="632" width="330" height="118" rx="18" fill="#f8fffd" stroke="#d7eee6"/>
+<rect x="764" y="650" width="56" height="56" rx="14" fill="#22b8a0"/>
+<text x="792" y="686" text-anchor="middle" font-size="28">T</text>
+<text class="t h3" x="838" y="674">TiffinConnect</text>
+<text class="t small" x="838" y="700">Customer + vendor tiffin</text><text class="t small" x="838" y="722">ordering platform</text>
+
+<rect x="1098" y="632" width="330" height="118" rx="18" fill="#f8fffd" stroke="#d7eee6"/>
+<rect x="1118" y="650" width="56" height="56" rx="14" fill="#3994a4"/>
+<text x="1146" y="686" text-anchor="middle" font-size="28">D</text>
+<text class="t h3" x="1192" y="674">DineFlow</text>
+<text class="t small" x="1192" y="700">QR restaurant ordering &amp;</text><text class="t small" x="1192" y="722">management system</text>
+
+<rect x="356" y="795" width="1116" height="42" rx="18" fill="#d9fff0"/>
+<text class="t h3" x="390" y="824">Let’s Connect!</text>
+<text class="t small" x="600" y="823">Open to QA internships, collaborations and learning opportunities.</text>
+</svg>
